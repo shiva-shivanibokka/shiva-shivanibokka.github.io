@@ -15,12 +15,12 @@ export const generatedProjects: Project[] = [
       "JavaScript",
       "LangGraph",
       "LangChain",
+      "MCP",
       "OpenAI",
       "Anthropic",
       "Gemini",
       "Groq",
-      "Ollama",
-      "FastAPI"
+      "Ollama"
     ],
     "url": "https://github.com/shiva-shivanibokka/CodePilot-SWE",
     "demo": "https://codepilot-swe-replay.vercel.app",
@@ -198,6 +198,7 @@ export const generatedProjects: Project[] = [
       "pytest"
     ],
     "url": "https://github.com/shiva-shivanibokka/unclaimed",
+    "demo": "https://youtu.be/6KOZU37lJcQ",
     "outcome": "Across 475 simulated households the question-selection engine made no false \"you qualify\" calls and missed no programs, while asking a median 54 questions against 71 for asking everything, and taking 11 conversational turns against 17."
   },
   {
